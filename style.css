@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'helvetica neue';
+    color: #ffff;
+}
+html,body{
+    height: 100%;
+    width:100%;
+}
+body{
+    background-color: black;
+    /* overflow: hidden; */
+}
+
+button{
+    padding: 15px 30px;
+    font-weight: 600;
+    background-color: crimson;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    position: relative; /*relative se cheez hawa me uth jati hai absolute se nhi uthti*/
+    /*hawa me matlab screen se upar*/
+    z-index: 9; /*helps put element(here button) above other screen body*/
+}
+
+button:active{
+    scale: 0.95;
+
+}
+main{
+    height:100%;
+    width:100%;
+    background-color: black;
+    display: flex; /*ik hi line me ayega*/
+    align-items: center;
+    justify-content: center;
+}
+
+/* h1{
+    font-size:20px;
+} */
